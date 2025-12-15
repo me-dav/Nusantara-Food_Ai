@@ -1,0 +1,23 @@
+@font-face {
+    font-family: 'Barong';
+    src: url('/static/fonts/Barong.woff2') format('woff2'),
+        url('/static/fonts/Barong.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+@font-face {
+    font-family: 'jawa';
+    src: url('/static/fonts/JavaIslandFreePersonalUsed.woff2') format('woff2'),
+        url('/static/fonts/JavaIslandFreePersonalUsed.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+.font-nusantara{
+    font-family: 'Barong',sans-serif;
+}
+.font-jawa{
+    font-family: 'jawa',sans-serif;
+}
